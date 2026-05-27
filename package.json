@@ -1,0 +1,14 @@
+{
+  "name": "yoav-cabinet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Cabinet (https://github.com/hilash/cabinet) instance — knowledge base + AI team. Run with `npm start`.",
+  "scripts": {
+    "start": "npx -y cabinetai@latest run",
+    "update": "npx -y cabinetai@latest update",
+    "doctor": "node scripts/doctor.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
